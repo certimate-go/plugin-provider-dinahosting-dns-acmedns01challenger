@@ -1,0 +1,7 @@
+{
+  "plugin.dinahosting-dns.name": "Dinahosting",
+  "plugin.dinahosting-dns.description": "ACME DNS-01 via Dinahosting.",
+  "plugin.dinahosting-dns.access.username": "Username",
+  "plugin.dinahosting-dns.access.password": "Password",
+  "plugin.dinahosting-dns.config.httpTimeout": "API request timeout in seconds"
+}

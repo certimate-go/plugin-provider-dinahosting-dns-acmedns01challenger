@@ -1,0 +1,14 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "dinahosting-dns",
+  "category": "apply",
+  "schema": {
+    "columns": [
+      {
+        "name": "httpTimeout",
+        "valueType": "number",
+        "labelKey": "plugin.dinahosting-dns.config.httpTimeout"
+      }
+    ]
+  }
+}

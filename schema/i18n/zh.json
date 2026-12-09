@@ -1,0 +1,7 @@
+{
+  "plugin.dinahosting-dns.name": "Dinahosting",
+  "plugin.dinahosting-dns.description": "通过 Dinahosting 完成 ACME DNS-01 验证。",
+  "plugin.dinahosting-dns.access.username": "用户名",
+  "plugin.dinahosting-dns.access.password": "密码",
+  "plugin.dinahosting-dns.config.httpTimeout": "HTTP 超时"
+}

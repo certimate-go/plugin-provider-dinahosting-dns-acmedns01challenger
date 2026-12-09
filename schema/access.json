@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "dinahosting-dns",
+  "category": "access",
+  "schema": {
+    "columns": [
+      {
+        "name": "username",
+        "valueType": "text",
+        "labelKey": "plugin.dinahosting-dns.access.username",
+        "required": true
+      },
+      {
+        "name": "password",
+        "valueType": "secret",
+        "labelKey": "plugin.dinahosting-dns.access.password",
+        "secret": true,
+        "required": true
+      }
+    ]
+  }
+}
